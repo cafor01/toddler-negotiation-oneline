@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 
-LINE = 'Mommy, only my feet are sleepy, so tuck them in and read the rest of me a story.'
+LINE = "Daddy, read one more story and I'll tell you which shoe has the snail."
 
 
 def main() -> None:

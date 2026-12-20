@@ -1,10 +1,10 @@
-# The Rest of Me
+# The Snail in the Shoe
 
 [![make.fun · u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65) [![rank](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/cafor01/toddler-negotiation-oneline/rank.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65) [![reward](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/cafor01/toddler-negotiation-oneline/reward.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
 
-> Mommy, only my feet are sleepy, so tuck them in and read the rest of me a story.
+> Daddy, read one more story and I'll tell you which shoe has the snail.
 
-A toddler accepts bedtime for the sleepy feet, then negotiates a story for the rest of the body. The line uses a child's literal logic and ordinary speech, with one connected argument ending in a small bodily loophole.
+A toddler trades a small secret for one more story. The bargain uses ordinary child speech, a concrete hiding place, and a last-word snail reveal that gives the parent a reason to listen.
 
 `main.py` writes this fixed line as UTF-8 to `entry.txt`, without a trailing newline. It creates the output directory if needed and overwrites the file on each run. Python's standard library is the only dependency.
 
@@ -26,9 +26,9 @@ Relative output directories resolve from the current working directory. Nothing 
 
 ## Validation summary
 
-48 initial candidates were scored for toddler voice, one-read humor, and freshness across six approaches; five were shortlisted. A review round then compared 15 texts in 18 subjective pairwise decisions, including working versions of six reviewer suggestions. The partial-bedtime feet idea was refined into the final line. The workshop, review notes, and test script live in `../work/`, outside the submission repository.
+48 initial candidates were scored across six approaches, with five shortlisted. The first review compared 15 texts in 18 subjective pairwise decisions. The final review developed 12 new variants and compared its top three against the existing line and a reviewer tightening in all 10 pairwise combinations. The snail-in-a-shoe bargain was chosen for its direct request, meaningful trade, and final-word reveal. The workshop, review notes, and test script live in `../work/`, outside the submission repository.
 
-The final line is 80 characters and 80 UTF-8 bytes, with one line and no newline characters. All 8 offline checks passed on Python 3.12.3, with 0 failures and 0 errors. Four real subprocess runs used the kit's `-P -s` flags: two fresh runs produced identical bytes, an existing file was overwritten, and a relative `OUTPUT_DIR` resolved correctly. The absolute override also exercised creation of a nested path containing spaces and Unicode. Every real run exited successfully with empty stdout and stderr. The `/output/entry.txt` default was checked using mocked filesystem writes, without writing outside the workspace.
+The final line is 70 characters and 70 UTF-8 bytes, with one line and no newline characters. All 8 offline checks passed on Python 3.12.3, with 0 failures and 0 errors. Four real subprocess runs used the kit's `-P -s` flags: two fresh runs produced identical bytes, an existing file was overwritten, and a relative `OUTPUT_DIR` resolved correctly. The absolute override also exercised creation of a nested path containing spaces and Unicode. Every real run exited successfully with empty stdout and stderr. The `/output/entry.txt` default was checked using mocked filesystem writes, without writing outside the workspace.
 
 Run the offline checks from the parent workspace:
 
